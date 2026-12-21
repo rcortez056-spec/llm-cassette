@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-cassette"
+version = "0.1.0"
+description = "Record a model's replies once, then replay them in tests so nothing calls a live model again."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+dependencies = []
+
+[project.scripts]
+llm-cassette = "llm_cassette.cli:main"
+
+[tool.setuptools]
+packages = ["llm_cassette"]

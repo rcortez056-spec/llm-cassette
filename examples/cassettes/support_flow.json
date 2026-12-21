@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "prompt": "classify this ticket: Refund for order 1042",
+      "prompt_sha256": "4b44924ba1db4e8540595210adc90e2ce1f6b0ad10bd335a5882c2b1115ad3e0",
+      "reply": "refund_request"
+    },
+    {
+      "prompt": "draft a reply for a refund_request: Refund for order 1042",
+      "prompt_sha256": "9589379de183f573428d09a0d15d9654e346bf25dd0ee9c5096db2d1873c557e",
+      "reply": "Hi Ana, your refund is on its way."
+    }
+  ],
+  "format": 1,
+  "label": "support flow"
+}
